@@ -33,4 +33,8 @@ export class AuthModal {
   async assertSignIn() {
     await expect(this.page.getByTestId('signOutButton')).toBeVisible();
   }
+
+  async assertError(message: string) {
+    await expect(this.page.getByText(message)).toBeVisible();
+  }
 }
