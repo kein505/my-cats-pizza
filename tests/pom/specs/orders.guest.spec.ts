@@ -13,7 +13,6 @@ test.describe('Orders', () => {
     await homePage.open();
     await homePage.addFirstCatToCart();
     await homePage.goToCheckoutFromCart();
-    await checkoutPage.signInInCheckout(testUsers.existing.email, testUsers.existing.password);
     await checkoutPage.fillAddress(testAdress);
     await checkoutPage.submit();
     await ordersPage.open();
